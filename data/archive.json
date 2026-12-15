@@ -1,0 +1,344 @@
+{
+ "items": [
+  {
+   "id": 67,
+   "name": "GGG Alledaagse Aandoeningen in de huisartsenpraktijk",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie",
+    "Samenwerking"
+   ],
+   "topics": [
+    "Passende zorg en deprescribing",
+    "Interprofessionele samenwerking"
+   ],
+   "fit": "Breed",
+   "uu": "Aanvrager",
+   "hu": "Nagaan",
+   "eligibilityNote": "Uitgewerkte aanvragen alleen voor wie een projectidee indiende.",
+   "summary": "Budget € 5 miljoen. Projectideeën sloten 7 december 2026; uitgewerkte aanvragen volgen uiterlijk 31 mei 2027.",
+   "why": "Volgen voor een vervolg.",
+   "budget": null,
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-12-07",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Projectidee",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Onbekend",
+   "url": "https://www.zonmw.nl/nl/subsidie/alledaagse-aandoeningen-de-huisartsenpraktijk",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 66,
+   "name": "RAAK-PRO, november 2026",
+   "funder": "Regieorgaan SIA",
+   "scope": "Nationaal",
+   "type": "Consortium of netwerk",
+   "lines": [
+    "Implementatie",
+    "Samenwerking",
+    "Transitie"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Interprofessionele samenwerking",
+    "Verspilling en milieu"
+   ],
+   "fit": "Kern",
+   "uu": "Partner",
+   "hu": "Aanvrager",
+   "eligibilityNote": "De hogeschool is aanvrager; een universiteit of andere onderzoeksorganisatie is verplicht in het consortium.",
+   "summary": "Vierjarig onderzoek tot € 750.000, met 30% bijdrage van de partners. Intentieverklaring sloot 3 september, aanvraag 17 november 2026. RAAK-PRO komt eens in de twee jaar.",
+   "why": "De regeling waarin HU en UU formeel samen optrekken. Volgende ronde naar verwachting 2028.",
+   "budget": {
+    "min": null,
+    "max": 750000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-11-17",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Tweejaarlijks",
+   "url": "https://regieorgaan-sia.nl/regelingen/raak-pro",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 65,
+   "name": "STIP ronde 5c: implementatie van farmacotherapie in de eerste lijn",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Therapietrouw en zelfmanagement"
+   ],
+   "fit": "Kern",
+   "uu": "Partner",
+   "hu": "Partner",
+   "eligibilityNote": "Aanvragers waren zorgaanbieders uit de eerste lijn.",
+   "summary": "Proeftuinen voor duurzame implementatie van bewezen interventies, tot € 200.000. Negen ideeën, vijf geselecteerd; bekendmaking maart of april 2027.",
+   "why": "Volgen voor een volgende STIP-ronde.",
+   "budget": {
+    "min": null,
+    "max": 200000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-10-27",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodiek",
+   "url": "https://www.zonmw.nl/nl/subsidie/stip-ronde-5c",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 64,
+   "name": "KIEM MV 2026",
+   "funder": "Regieorgaan SIA",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Transitie"
+   ],
+   "topics": [
+    "Verspilling en milieu",
+    "Netwerk en valorisatie"
+   ],
+   "fit": "Breed",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Hogescholen, universiteiten en andere kennisinstellingen.",
+   "summary": "Verkennend onderzoek met een innovatieve impactondernemer in het consortium, tot € 40.000.",
+   "why": "Volgen voor een ronde in 2027.",
+   "budget": {
+    "min": null,
+    "max": 40000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-09-15",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "1 ronde",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Jaarlijks",
+   "url": "https://regieorgaan-sia.nl/calls/kiem-mv",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 63,
+   "name": "GGG Open Ronde 16",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie",
+    "Transitie"
+   ],
+   "topics": [
+    "Therapietrouw en zelfmanagement",
+    "Medicatieveiligheid en polyfarmacie",
+    "Passende zorg en deprescribing"
+   ],
+   "fit": "Kern",
+   "uu": "Aanvrager",
+   "hu": "Nagaan",
+   "eligibilityNote": "Uitgewerkte aanvragen alleen voor wie een projectidee indiende.",
+   "summary": "Er kwamen 87 projectideeën binnen. Uitgewerkte aanvragen zijn uiterlijk 2 maart 2027 verwacht.",
+   "why": "Voorloper van Open Ronde 17.",
+   "budget": {
+    "min": null,
+    "max": 1500000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-09-14",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Projectidee",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Jaarlijks",
+   "url": "https://www.zonmw.nl/nl/subsidie/open-ronde-16",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 62,
+   "name": "GGG Onderzoek met Bestaande Data ronde 3",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie",
+    "Transitie"
+   ],
+   "topics": [
+    "Digitale zorg en data",
+    "Passende zorg en deprescribing"
+   ],
+   "fit": "Breed",
+   "uu": "Aanvrager",
+   "hu": "Nagaan",
+   "eligibilityNote": "Uitgewerkte aanvragen alleen op uitnodiging.",
+   "summary": "Projectideeën sloten 4 augustus 2026. Wie een positief advies kreeg, dient uiterlijk 26 januari 2027 de uitgewerkte aanvraag in.",
+   "why": "Volgen voor een ronde 4.",
+   "budget": null,
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-08-04",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Projectidee",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodiek",
+   "url": "https://www.zonmw.nl/nl/subsidie/onderzoek-met-bestaande-data-ronde-3",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 61,
+   "name": "RAAK-publiek, juni 2026",
+   "funder": "Regieorgaan SIA",
+   "scope": "Nationaal",
+   "type": "Consortium of netwerk",
+   "lines": [
+    "Implementatie",
+    "Samenwerking"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Interprofessionele samenwerking"
+   ],
+   "fit": "Kern",
+   "uu": "Partner",
+   "hu": "Aanvrager",
+   "eligibilityNote": "De hogeschool is aanvrager.",
+   "summary": "Ronde met € 7,125 miljoen en maximaal € 375.000 per aanvraag. Bekendmaking in december 2026.",
+   "why": "Voorloper van de ronde van juni 2027.",
+   "budget": {
+    "min": null,
+    "max": 375000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-06-16",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "1 ronde",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Jaarlijks",
+   "url": "https://regieorgaan-sia.nl/financiering/raak-publiek/indieningsronde-juni-2026/",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 60,
+   "name": "GGG Implementatie ronde 3",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie"
+   ],
+   "topics": [
+    "Implementatie in de praktijk"
+   ],
+   "fit": "Kern",
+   "uu": "Aanvrager",
+   "hu": "Nagaan",
+   "eligibilityNote": "",
+   "summary": "Vier aanvragen, waarvan er bij de laatste stand twee waren toegekend. Projectideeën sloten 18 november 2025, aanvragen 12 mei 2026.",
+   "why": "Voorloper van ronde 4.",
+   "budget": null,
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-05-12",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodiek",
+   "url": "https://www.zonmw.nl/nl/subsidie/goed-gebruik-geneesmiddelen-implementatie-ronde-3",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 59,
+   "name": "GGG Extramurale Farmaceutische Zorg ronde 1",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie",
+    "Samenwerking",
+    "Transitie"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Interprofessionele samenwerking",
+    "Verspilling en milieu"
+   ],
+   "fit": "Kern",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Open inschrijving voor projecten met apothekers, huisartsen, wijkverpleging of het sociaal domein.",
+   "summary": "Eerste ronde met € 5,41 miljoen; zeven projecten toegekend. Projectideeën sloten 26 augustus 2025, aanvragen 3 maart 2026.",
+   "why": "Voorloper van ronde 2, die in de eerste helft van 2027 opent.",
+   "budget": {
+    "min": null,
+    "max": 320000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2026-03-03",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodiek",
+   "url": "https://www.zonmw.nl/nl/subsidie/extramurale-farmaceutische-zorg-0",
+   "pecpId": null,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-15"
+  }
+ ]
+}

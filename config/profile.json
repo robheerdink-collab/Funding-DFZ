@@ -1,0 +1,149 @@
+{
+  "title": "Funding Watch Duurzame Farmaceutische Zorg",
+  "siteUrl": "https://robheerdink-collab.github.io/Funding-DFZ/",
+  "repoUrl": "https://github.com/robheerdink-collab/Funding-DFZ",
+  "contactName": "Rob Heerdink",
+  "contactEmail": "e.r.heerdink@uu.nl",
+  "launched": "2026-12-15",
+  "lines": [
+    {
+      "name": "Implementatie",
+      "key": "imp",
+      "description": "Bewezen medicatiezorg laten landen in de dagelijkse praktijk: therapietrouw, medicatieveiligheid, kwetsbare groepen"
+    },
+    {
+      "name": "Samenwerking",
+      "key": "sam",
+      "description": "Samen rond medicatie: apotheker, huisarts, wijkverpleging, paramedici en mantelzorgers"
+    },
+    {
+      "name": "Transitie",
+      "key": "tra",
+      "description": "Minder verspilling en milieu-impact, doelmatig voorschrijven en stoppen waar het kan"
+    },
+    {
+      "name": "Talent en netwerk",
+      "key": "tal",
+      "description": "Promoties, postdocs, reizen, prijzen en netwerkgeld die DFZ-onderzoekers verder helpen"
+    }
+  ],
+  "vocabularies": {
+    "lines": [
+      "Implementatie",
+      "Samenwerking",
+      "Transitie",
+      "Talent en netwerk"
+    ],
+    "fit": [
+      "Kern",
+      "Breed"
+    ],
+    "fitHelp": {
+      "Kern": "De call gaat inhoudelijk over farmaceutische zorg, implementatie, samenwerking of duurzaamheid in de zorg",
+      "Breed": "Een bredere regeling waarin een DFZ-voorstel past"
+    },
+    "eligibility": [
+      "Aanvrager",
+      "Partner",
+      "Nee",
+      "Nagaan"
+    ],
+    "scope": [
+      "Lokaal",
+      "Regionaal",
+      "Nationaal",
+      "Europees",
+      "Internationaal"
+    ],
+    "type": [
+      "Projectsubsidie",
+      "Consortium of netwerk",
+      "Persoonsgebonden beurs",
+      "Opdracht",
+      "Reis of congres",
+      "Prijs"
+    ],
+    "topics": [
+      "Therapietrouw en zelfmanagement",
+      "Medicatieveiligheid en polyfarmacie",
+      "Implementatie in de praktijk",
+      "Interprofessionele samenwerking",
+      "Mantelzorg en informele zorg",
+      "Verspilling en milieu",
+      "Passende zorg en deprescribing",
+      "Kwetsbare groepen en gezondheidsvaardigheden",
+      "Digitale zorg en data",
+      "Onderwijs en talent",
+      "Netwerk en valorisatie"
+    ],
+    "status": [
+      "Open",
+      "Aangekondigd",
+      "Doorlopend",
+      "Gesloten"
+    ],
+    "deadlineStage": [
+      "Aanvraag",
+      "Vooraanmelding",
+      "Projectidee",
+      "Intentieverklaring",
+      "Uitgewerkte aanvraag",
+      "Registratie",
+      "Nominatie",
+      "Geen vaste deadline"
+    ],
+    "phases": [
+      "1 ronde",
+      "2 rondes",
+      "Wisselend",
+      "Onbekend"
+    ],
+    "recurrence": [
+      "Jaarlijks",
+      "Meerdere rondes per jaar",
+      "Tweejaarlijks",
+      "Periodiek",
+      "Doorlopend",
+      "Eenmalig",
+      "Onbekend"
+    ],
+    "currency": [
+      "EUR",
+      "GBP",
+      "USD",
+      "DKK",
+      "CHF",
+      "SEK",
+      "NOK"
+    ]
+  },
+  "sources": {
+    "Funding Watch PECP (altijd eerst)": [
+      "https://github.com/robheerdink-collab/funding-watch — data/opportunities.json, wekelijks op zaterdagochtend bijgewerkt. Neem nieuwe en gewijzigde calls over die bij DFZ passen."
+    ],
+    "Hbo en praktijkgericht onderzoek": [
+      "Regieorgaan SIA: RAAK-mkb, RAAK-publiek, RAAK-PRO, KIEM, SPRONG, hbo-postdoc, Fellowships voor docent-onderzoekers, lectorenplatforms, internationale ronden (THCS, DUT). De overzichtspagina met filters mag niet automatisch worden gelezen; gebruik WebSearch en de pagina's van losse calls.",
+      "NWO Promotiebeurs voor leraren (2027 is het laatste jaar)",
+      "Openbare HU-regelingen voor onderzoek en promoveren (alleen als de pagina openbaar is)"
+    ],
+    "Nationaal": [
+      "ZonMw Goed Gebruik Geneesmiddelen: https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes (elke run lezen)",
+      "ZonMw subsidiekalender: https://www.zonmw.nl/nl/subsidies, met Kaderprogramma Passende Zorg, Langdurige Zorg en Ondersteuning, Verpleging en Verzorging (oproep over professionals en informele zorg verwacht), eerstelijnszorg, gezondheidsvaardigheden",
+      "ZonMw over duurzame zorg: https://www.zonmw.nl/nl/duurzame-zorg",
+      "NWO: KIC (ook circulaire medicijnketen), NWA, SSH Open Competitie",
+      "Health~Holland (TKI LSH)",
+      "Zorginstituut Nederland, ministeries van VWS en IenW (Green Deal Duurzame Zorg, medicijnresten uit water), RVO",
+      "KNMP, PRISMA, Lareb, Instituut Verantwoord Medicijngebruik",
+      "Gezondheidsfondsen met ruimte voor therapietrouw of praktijkonderzoek: Longfonds, Diabetes Fonds, Trombosestichting, KWF, Hartstichting, Nierstichting, ReumaNederland"
+    ],
+    "Lokaal en regionaal": [
+      "UU Pathways to Sustainability, Utrechts Universiteitsfonds, EWUU-alliantie",
+      "Provincie Utrecht, Regio Deal, Health Hub Utrecht, ROM Utrecht Region"
+    ],
+    "Europees en internationaal": [
+      "Horizon Europe Cluster 1 (CARE, ENVHLTH, IND) en Cluster 6 (zero pollution, medicijnresten)",
+      "THCS, EU4Health, COST, Interreg Noordwest-Europa en Noordzee, LIFE",
+      "FIP, ESCP, PCNE, ESPACOMP, EAHP, Pharmacy Research UK, Wellcome climate and health"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+name: Links controleren
+
+on:
+  schedule:
+    - cron: "20 7 * * 0" # zondag, de dag na de wekelijkse update
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test alle links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Veel financiers weigeren bots (403/429); die tellen niet als kapot.
+          args: >-
+            --no-progress
+            --max-concurrency 4
+            --timeout 30
+            --max-retries 2
+            --accept 200..=299,403,429
+            --exclude 'ewuu\.nl'
+            data/opportunities.json
+          output: ./lychee/report.md
+          fail: false
+      - name: Open een issue bij kapotte links
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Kapotte links in Funding Watch DFZ
+          content-filepath: ./lychee/report.md
+          labels: kapotte-link

@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Funding Watch DFZ//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Funding Watch DFZ
+X-WR-TIMEZONE:Europe/Amsterdam
+BEGIN:VEVENT
+UID:funding-dfz-1-20261222@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline uitgewerkte aanvraag: Geneesmiddelen VIMP 2026-1 (verspre
+ idings- en implementatie-impuls)
+DESCRIPTION:ZonMw. UU: aanvrager\, HU: aanvrager.\n\nImpuls binnen Goed Ge
+ bruik Geneesmiddelen om resultaten van afgerond ZonMw-onderzoek in de pra
+ ktijk te krijgen. Alleen verspreiden is niet genoeg: er moet implementati
+ e in zitten. Maximaal € 50.000 en 18 maanden per project\, uit een tota
+ al van € 250.000. De ronde kan eerder dicht als het geld op is. Sluit 2
+ 2 december 2026 om 14.00 uur; indienen in het Nederlands.\n\nhttps://www.
+ zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1
+URL:https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-2-20261222@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline aanvraag: ISP-opleiding: leren door implementeren (subsid
+ ie voor de praktijkcasus)
+DESCRIPTION:ZonMw. UU: aanvrager\, HU: aanvrager.\n\nVergoedt de uren die 
+ een fellow besteedt aan de verplichte praktijkcasus in de opleiding tot I
+ mplementation Science Practitioner\, onderdeel van het Kaderprogramma Pas
+ sende Zorg. Maximaal € 25.000 per aanvraag uit € 625.000\, op volgord
+ e van binnenkomst. Projecten duren hooguit 18 maanden en zijn uiterlijk 1
+ 3 juli 2028 klaar.\n\nhttps://www.zonmw.nl/nl/subsidie/isp-opleiding-lere
+ n-door-implementeren
+URL:https://www.zonmw.nl/nl/subsidie/isp-opleiding-leren-door-implementere
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-45-20270101@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline aanvraag: KNMP Stipendiafonds: studiereis naar het buiten
+ land
+DESCRIPTION:KNMP. UU: aanvrager\, HU: nee.\n\nBeurs voor farmaciestudenten
+  die minstens twee weken in het buitenland onderzoek doen als onderdeel v
+ an hun studie. Beoordeling drie keer per jaar\, met sluitingsdata 1 janua
+ ri\, 1 juli en 1 oktober. Een lichte aanvraag levert € 300 tot € 500 
+ op\, een zware kan hoger uitvallen. Eén aanvraag per student\, vóór de
+  start van het onderzoek.\n\nhttps://www.knmp.nl/beroepsontwikkeling/onde
+ rzoek/stipendiafonds
+URL:https://www.knmp.nl/beroepsontwikkeling/onderzoek/stipendiafonds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-8-20270112@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline aanvraag: Fellowships voor docent-onderzoekers\, januari 
+ 2027
+DESCRIPTION:Regieorgaan SIA. UU: nee\, HU: aanvrager.\n\nTraject van 12 to
+ t 18 maanden voor minimaal 0\,4 fte waarin een docent of onderzoeker in h
+ et hbo zich verder ontwikkelt in praktijkgericht onderzoek. De hogeschool
+  draagt minstens 25% van de totale trajectkosten bij. Sluit 12 januari 20
+ 27 om 14.00 uur. De link gaat naar de officiële oproep in de Staatscoura
+ nt.\n\nhttps://zoek.officielebekendmakingen.nl/stcrt-2026-31435.pdf
+URL:https://zoek.officielebekendmakingen.nl/stcrt-2026-31435.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-9-20270112@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline aanvraag: Promotiebeurs voor leraren 2027-I
+DESCRIPTION:NWO. UU: partner\, HU: aanvrager.\n\nMaakt een docent maximaal
+  vijf jaar voor hooguit 0\,4 fte vrij om te promoveren op een zelfgekozen
+  onderwerp met waarde voor het onderwijs. In deze ronde is € 5\,5 miljo
+ en beschikbaar voor naar verwachting maximaal 24 aanvragen. Sluit 12 janu
+ ari 2027 om 14.00 uur. Na 2027 stopt de regeling.\n\nhttps://www.nwo.nl/c
+ alls/promotiebeurs-voor-leraren-2027-i
+URL:https://www.nwo.nl/calls/promotiebeurs-voor-leraren-2027-i
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-40-20270118@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline vooraanmelding: Longfonds Consortium Grant 2027
+DESCRIPTION:Longfonds. UU: aanvrager\, HU: nagaan.\n\nTwee subsidies tot 
+ € 700.000 voor consortia rond preventie en behandeling van chronische l
+ ongziekten\, waarvan één voor klinisch of populatieonderzoek. Patiënte
+ n doen vanaf het schrijven mee. Vooraanmelding uiterlijk 18 januari 2027 
+ om 12.00 uur\, volledige aanvraag uiterlijk 20 mei 2027.\n\nhttps://resea
+ rch.longfonds.nl/grants-and-other-support/consortium-grants
+URL:https://research.longfonds.nl/grants-and-other-support/consortium-gran
+ ts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-3-20270119@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline projectidee: Passende Zorg: Research initiated ronde 2\, 
+ organisatie van passende zorg
+DESCRIPTION:ZonMw. UU: aanvrager\, HU: nagaan.\n\nOnderzoek naar intervent
+ ies\, zorgpaden en organisatievormen die niet-passende verzekerde zorg te
+ rugdringen en capaciteit beter benutten. Tot € 1 miljoen per project vo
+ or maximaal vier jaar\, uit € 10 miljoen. Het intentieformulier moest o
+ p 8 december 2026 binnen zijn; het projectidee volgt uiterlijk 19 januari
+  2027 om 14.00 uur. Uitgewerkte aanvragen zijn op uitnodiging\, uiterlijk
+  28 september 2027.\n\nhttps://www.zonmw.nl/nl/subsidie/research-initiate
+ d-ronde-2-onderzoek-naar-organisatie-van-passende-zorg
+URL:https://www.zonmw.nl/nl/subsidie/research-initiated-ronde-2-onderzoek-
+ naar-organisatie-van-passende-zorg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-11-20270119@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline aanvraag: Financiering hbo-postdoc\, januari 2027
+DESCRIPTION:Regieorgaan SIA. UU: nee\, HU: aanvrager.\n\nPostdocaanstellin
+ g van 2\,5 jaar voor minimaal 0\,8 fte bij een hogeschool. Maximaal € 1
+ 25.000 subsidie per traject; het plafond is € 4 miljoen\, goed voor naa
+ r verwachting maximaal 32 toekenningen. Sluit 19 januari 2027 om 14.00 uu
+ r\, besluit in mei 2027.\n\nhttps://regieorgaan-sia.nl/calls/financiering
+ -hbo-postdoc-januari-2027
+URL:https://regieorgaan-sia.nl/calls/financiering-hbo-postdoc-januari-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-16-20270119@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline aanvraag: SSH Open Competitie Explore 2027\, ronde 1
+DESCRIPTION:NWO. UU: aanvrager\, HU: nagaan.\n\nKlein project van 6 tot 24
+  maanden binnen de sociale en geesteswetenschappen\, tot € 50.000. Eén
+  aanvrager\, geen medeaanvragers en maximaal één Open Competitie-voorst
+ el per jaar. Sluit 19 januari 2027 om 14.00 uur; daarna volgen ronden op 
+ 6 april en 14 september.\n\nhttps://www.nwo.nl/en/calls/ssh-open-competit
+ ion-explore-2027-round-1
+URL:https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-26-20270121@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline vooraanmelding: THCS 2027: Transforming the Health and Ca
+ re Workforce for Sustainable and Resilient Systems
+DESCRIPTION:THCS Partnership. UU: aanvrager\, HU: aanvrager.\n\nInternatio
+ nale consortia die onderzoek doen naar het zorgpersoneel van de toekomst.
+  Eindgebruikers\, bedrijven en kennisinstellingen horen in elk consortium
+ . Vooraanmelding uiterlijk 21 januari 2027 om 14.00 uur\, volledige aanvr
+ aag uiterlijk 24 juni 2027. De pagina's noemen geen bedrag per project.\n
+ \nhttps://regieorgaan-sia.nl/calls/transforming-health-and-care-systems-2
+ 027-thcs
+URL:https://regieorgaan-sia.nl/calls/transforming-health-and-care-systems-
+ 2027-thcs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-12-20270126@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Deadline aanvraag: SPRONG Informele Zorg
+DESCRIPTION:Regieorgaan SIA. UU: nagaan\, HU: partner.\n\nBouwt in vier ja
+ ar aan een sterke onderzoeksgroep rond informele zorg\, met een tweede fa
+ se van vier jaar daarna. Maximaal € 1 miljoen per aanvraag en ook maxim
+ aal € 1 miljoen in totaal\, dus in de praktijk één toekenning. Partne
+ rs dragen minimaal 50% van het subsidiebedrag bij\, in geld of natura. Sl
+ uit 26 januari 2027 om 14.00 uur. ZonMw zet hiernaast een oproep uit over
+  samenwerking tussen professionals en informele zorgverleners.\n\nhttps:/
+ /regieorgaan-sia.nl/calls/sprong-informele-zorg
+URL:https://regieorgaan-sia.nl/calls/sprong-informele-zorg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-55-20270205@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline aanvraag: Utrechts Universiteitsfonds: subsidie voor onde
+ rzoekers\, ronde 1 2027
+DESCRIPTION:Utrechts Universiteitsfonds. UU: aanvrager\, HU: nee.\n\nBijdr
+ age aan onderzoeksverblijf in het buitenland\, onderzoeks- of onderwijsko
+ sten of een congres. Elk fonds op naam heeft eigen criteria. Ronde 1 loop
+ t van 11 januari tot 5 februari 2027; daarna sluiten ronden op 26 maart\,
+  7 mei\, 2 juli\, 8 oktober en 26 november.\n\nhttps://www.uu.nl/en/organ
+ isation/donate/apply-for-subsidies/funding-for-researchers
+URL:https://www.uu.nl/en/organisation/donate/apply-for-subsidies/funding-f
+ or-researchers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-4-20270209@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Deadline projectidee: Passende Zorg: onderzoeksconsortia voor pass
+ end zorgaanbod over de hele zorgketen (MSZ)
+DESCRIPTION:ZonMw. UU: partner\, HU: partner.\n\nVoor consortia die de pat
+ iëntreis door de hele zorgketen volgen en drie praktijkvragen over besta
+ ande zorg uitwerken. Passend betekent hier: waarde voor de patiënt afgez
+ et tegen kosten\, arbeidsinzet en milieu-impact. Tot € 4\,5 miljoen per
+  aanvraag voor maximaal 66 maanden\, uit € 18 miljoen; cofinanciering v
+ erplicht. Projectideeën in het Engels uiterlijk 9 februari 2027 om 14.00
+  uur\, uitgewerkte aanvragen op uitnodiging uiterlijk 5 oktober 2027.\n\n
+ https://www.zonmw.nl/nl/subsidie/onderzoeksconsortia-voor-passend-zorgaan
+ bod-over-de-gehele-zorgketen-msz
+URL:https://www.zonmw.nl/nl/subsidie/onderzoeksconsortia-voor-passend-zorg
+ aanbod-over-de-gehele-zorgketen-msz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-27-20270217@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Deadline aanvraag: HORIZON-HLTH-2027-01-CARE-02: bijwerkingen door
+  meerdere medicijnen
+DESCRIPTION:Horizon Europe. UU: aanvrager\, HU: aanvrager.\n\nPersoonlijke
+  aanpak om bijwerkingen te verminderen bij mensen die drie of meer medici
+ jnen gebruiken. Voorstellen combineren farmacogenomica en andere biomarke
+ rs met patiëntendossiers\, AI en beslisondersteuning\, en leveren input 
+ voor richtlijnen over (de)prescribing. Er is € 38 miljoen voor ongeveer
+  vier projecten van € 8 tot 10 miljoen. Sluit 17 februari 2027 om 17.00
+  uur.\n\nhttps://ec.europa.eu/info/funding-tenders/opportunities/portal/s
+ creen/opportunities/topic-details/horizon-hlth-2027-01-care-02
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/
+ opportunities/topic-details/horizon-hlth-2027-01-care-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-28-20270217@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Deadline aanvraag: HORIZON-HLTH-2027-01-STAYHLTH-01: zelfstandig l
+ even met een beperking
+DESCRIPTION:Horizon Europe. UU: aanvrager\, HU: aanvrager.\n\nOnderzoek na
+ ar zelfstandig wonen en meedoen van mensen met een langdurige lichamelijk
+ e\, psychische\, verstandelijke of zintuiglijke beperking. Medicijnen wor
+ den genoemd als een van de mogelijke oplossingen. Ongeveer € 40 miljoen
+  voor zo'n vijf projecten van € 6 tot 8 miljoen. Sluit 17 februari 2027
+ .\n\nhttps://ec.europa.eu/info/funding-tenders/opportunities/portal/scree
+ n/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/
+ opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-29-20270224@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Deadline aanvraag: EU4Health werkprogramma 2026: actiesubsidies
+DESCRIPTION:EU4Health. UU: aanvrager\, HU: aanvrager.\n\nElf onderwerpen\,
+  samen ongeveer € 49 miljoen\, waaronder AI in de eerste lijn en klaar 
+ zijn voor hergebruik van zorgdata. Meestal wordt per onderwerp één voor
+ stel toegekend. Sluit 24 februari 2027 om 17.00 uur; een tweede reeks ope
+ nt naar verwachting 7 januari en sluit 7 april 2027.\n\nhttps://hadea.ec.
+ europa.eu/programmes/eu4health/calls-and-contracts/tentative-calendar_en
+URL:https://hadea.ec.europa.eu/programmes/eu4health/calls-and-contracts/te
+ ntative-calendar_en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-13-20270302@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Deadline aanvraag: RAAK-mkb\, maart 2027
+DESCRIPTION:Regieorgaan SIA. UU: partner\, HU: aanvrager.\n\nTweejarig pra
+ ktijkgericht onderzoek van een hogeschool met mkb-bedrijven. Maximaal €
+  375.000 subsidie; daar hoort € 325.000 eigen bijdrage en cofinancierin
+ g bij\, in geld of natura. Hooguit 25% van de subsidie gaat naar partners
+  die geen hogeschool zijn. Open sinds 5 november 2026\, sluit 2 maart 202
+ 7 om 14.00 uur\, bekendmaking in september 2027.\n\nhttps://regieorgaan-s
+ ia.nl/calls/raak-mkb-maart-2027
+URL:https://regieorgaan-sia.nl/calls/raak-mkb-maart-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-18-20270302@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Deadline aanvraag: NWA Wetenschapscommunicatie 2027: Pioniers
+DESCRIPTION:NWO. UU: aanvrager\, HU: partner.\n\nTot € 50.000 voor maxim
+ aal 18 maanden om nieuwe vormen van wetenschapscommunicatie te maken en t
+ e testen voor doelgroepen die je nu nauwelijks bereikt. De doelgroep doet
+  mee en het plan bevat een impactmeting. Sluit 2 maart 2027 om 14.00 uur.
+ \n\nhttps://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument
+ -1-pioneers
+URL:https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-
+ 1-pioneers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-39-20270331@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline aanvraag: FIP SAPS Congress Attendance Grant 2027 (Kuala 
+ Lumpur)
+DESCRIPTION:FIP. UU: aanvrager\, HU: aanvrager.\n\nBijdrage om het FIP-con
+ gres van 12 tot 15 september 2027 in Kuala Lumpur te bezoeken. Aanvragen 
+ uiterlijk 31 maart 2027 via het formulier op de SAPS-pagina. Het bedrag s
+ taat er niet bij.\n\nhttps://www.fip.org/administrative-pharmacy
+URL:https://www.fip.org/administrative-pharmacy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-dfz-17-20270406@robheerdink-collab.github.io
+DTSTAMP:20261215T093010Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Deadline aanvraag: SSH Open Competitie Explore 2027\, ronde 2 en 3
+DESCRIPTION:NWO. UU: aanvrager\, HU: nagaan.\n\nVervolgronden van dezelfde
+  regeling: tot € 50.000 voor 6 tot 24 maanden\, één aanvrager. Deadli
+ nes op 6 april en 14 september 2027 om 14.00 uur. Maximaal één Open Com
+ petitie-voorstel per kalenderjaar; stem de domeinkeuze bij een onderwerp 
+ uit de zorg vooraf af met NWO.\n\nhttps://www.nwo.nl/en/researchprogramme
+ s/open-competition-ssh
+URL:https://www.nwo.nl/en/researchprogrammes/open-competition-ssh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+name: Call doorgeven
+description: Een subsidie, beurs of prijs die op Funding Watch DFZ hoort
+title: "Suggestie: "
+labels: ["suggestie"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link naar de officiële pagina van de call
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Waarom past deze bij duurzame farmaceutische zorg?
+      description: Mag leeg blijven. Let op, wat je hier schrijft is openbaar.
+    validations:
+      required: false

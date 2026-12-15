@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funding Watch Duurzame Farmaceutische Zorg</title>
+  <meta name="description" content="Subsidies, beurzen en prijzen voor onderzoek naar duurzame farmaceutische zorg aan de Universiteit Utrecht en Hogeschool Utrecht.">
+  <meta name="robots" content="noindex">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="alternate" type="text/calendar" title="Deadlines Funding Watch DFZ" href="deadlines.ics">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-35 16 16)'%3E%3Cpath d='M16 9H9a7 7 0 0 0 0 14h7z' fill='%23FFCD00'/%3E%3Cpath d='M16 9h7a7 7 0 0 1 0 14h-7z' fill='%230079C1'/%3E%3C/g%3E%3C/svg%3E">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">Naar de lijst met calls</a>
+
+  <header class="top">
+    <div class="wrap top__bar">
+      <p class="top__who">Universiteit Utrecht en Hogeschool Utrecht</p>
+      <nav class="menu" aria-label="Meer">
+        <button type="button" aria-expanded="false" aria-controls="panel-calendar">Deadlines in je agenda</button>
+        <button type="button" aria-expanded="false" aria-controls="panel-suggest">Call doorgeven</button>
+        <button type="button" aria-expanded="false" aria-controls="panel-about">Over deze lijst</button>
+        <a href="subsidies.csv" download>Download lijst</a>
+      </nav>
+    </div>
+
+    <div class="panel" id="panel-calendar" hidden>
+      <div class="wrap panel__in">
+        <div>
+          <h2>Zet alle bevestigde deadlines in je agenda</h2>
+          <p>Abonneer je één keer. Nieuwe en gewijzigde deadlines komen er na elke wekelijkse update vanzelf bij. Verwachte data staan er niet in.</p>
+          <div class="copy">
+            <label class="vh" for="ics-input">Agendalink</label>
+            <input id="ics-input" type="text" readonly value="https://robheerdink-collab.github.io/Funding-DFZ/deadlines.ics">
+            <button type="button" id="ics-copy">Kopieer link</button>
+          </div>
+          <p class="copy__done" id="ics-done" role="status" aria-live="polite"></p>
+        </div>
+        <dl class="howto">
+          <dt>Outlook</dt><dd>Agenda toevoegen, Abonneren via internet, plak de link.</dd>
+          <dt>Google Agenda</dt><dd>Andere agenda’s, plusteken, Via URL, plak de link.</dd>
+          <dt>Apple Agenda</dt><dd>Archief, Nieuw agenda-abonnement, plak de link.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-suggest" hidden>
+      <div class="wrap panel__in">
+        <div>
+          <h2>Mis je een subsidie, beurs of prijs?</h2>
+          <p>Stuur de link naar de call. Na controle komt hij bij de volgende wekelijkse update op de lijst.</p>
+          <p class="actions">
+            <a class="btn" data-suggest-mail href="mailto:e.r.heerdink@uu.nl?subject=Funding%20Watch%20DFZ%3A%20call">Mail de link</a>
+            <a class="btn btn--line" id="suggest-github" href="https://github.com/robheerdink-collab/Funding-DFZ/issues/new?template=call-doorgeven.yml" target="_blank" rel="noopener">Doorgeven via GitHub</a>
+          </p>
+        </div>
+        <p>Voor GitHub heb je een gratis account nodig. Wat je daar invult is openbaar; mailen kan altijd.</p>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-about" hidden>
+      <div class="wrap panel__in">
+        <div>
+          <h2>Zo blijft de lijst actueel</h2>
+          <p>Elke week controleert een geautomatiseerde taak (Claude) de calls bij de financiers, voegt nieuwe toe en verplaatst gesloten calls naar het archief. Status en resterende dagen worden berekend op het moment dat je de pagina opent.</p>
+          <p>“Verwacht” betekent dat een nieuwe ronde waarschijnlijk is, maar dat de financier nog geen datum heeft genoemd. De maand is dan een schatting op basis van de vorige ronde.</p>
+          <p>“Nagaan” bij UU of HU betekent dat uit de call niet duidelijk bleek of die instelling kan aanvragen. Lees altijd de call zelf voordat je begint.</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://robheerdink-collab.github.io/funding-watch/">Funding Watch van Pharmacoepidemiology &amp; Clinical Pharmacology</a>, met algemene persoonsbeurzen zoals Veni, ERC en MSCA</li>
+          <li><a href="https://www.internationalhu.com/research/sustainable-pharmaceutical-care">Lectoraat Duurzame Farmaceutische Zorg</a></li>
+          <li><a id="changelog-link" href="https://github.com/robheerdink-collab/Funding-DFZ/tree/HEAD/updates" target="_blank" rel="noopener">Wijzigingen per week</a></li>
+          <li>Beheer: <span data-contact-name>Rob Heerdink</span>, <a data-contact href="mailto:e.r.heerdink@uu.nl"><span data-contact-email>e.r.heerdink@uu.nl</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro wrap">
+    <h1>Funding Watch Duurzame Farmaceutische Zorg</h1>
+    <p class="intro__lead">Subsidies, beurzen en prijzen voor onderzoek naar medicatiezorg die werkt voor patiënt, zorgverlener en planeet.</p>
+    <fieldset class="from" id="from">
+      <legend>Ik vraag aan vanuit</legend>
+      <div class="from__opts"></div>
+    </fieldset>
+  </section>
+
+  <section class="wrap lines" aria-label="Onderzoekslijnen">
+    <div class="lines__grid" id="lines"></div>
+  </section>
+
+  <section class="roll" aria-labelledby="roll-title">
+    <div class="wrap roll__head">
+      <h2 id="roll-title">Deadlines in de komende 12 weken</h2>
+      <p>Elk zakje is een week, elke pil een deadline. <span class="key"><span class="pill pill--imp" aria-hidden="true"></span>bevestigd</span> <span class="key"><span class="pill pill--imp pill--exp" aria-hidden="true"></span>verwacht</span></p>
+    </div>
+    <div class="roll__scroll"><div class="roll__strip" id="roll"></div></div>
+  </section>
+
+  <main class="wrap layout">
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="filters__top"><h2>Filter</h2><button type="button" class="linkbtn" id="reset">Alles wissen</button></div>
+      <div id="filter-groups"></div>
+    </aside>
+
+    <section class="results" id="results" aria-labelledby="results-title" tabindex="-1">
+      <div class="results__bar">
+        <label class="search"><span class="vh">Zoek in de calls</span><input type="search" id="q" placeholder="Zoek op financier, call of onderwerp" autocomplete="off"></label>
+        <button type="button" class="filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false">Filters</button>
+      </div>
+      <div class="results__meta">
+        <h2 id="results-title" aria-live="polite">Calls laden</h2>
+        <div class="results__ctl">
+          <label class="check"><input type="checkbox" id="show-archive"> Toon gesloten calls</label>
+          <label class="sort">Sorteer
+            <select id="sort">
+              <option value="deadline">op deadline</option>
+              <option value="fit">op aansluiting bij DFZ</option>
+              <option value="budget">op bedrag</option>
+              <option value="funder">op financier</option>
+              <option value="added">op nieuwste</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p class="week-note" id="week-note" hidden></p>
+      <ol class="list" id="list"></ol>
+      <p class="empty" id="empty" hidden>Geen calls met deze filters. Wis een filter of toon ook gesloten calls.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p id="foot-build"></p>
+      <p>Controleer bedragen, data en voorwaarden altijd op de pagina van de financier. Vragen of aanvullingen: <a data-contact href="mailto:e.r.heerdink@uu.nl"><span data-contact-email>e.r.heerdink@uu.nl</span></a>.</p>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap">Deze pagina heeft JavaScript nodig. De lijst staat ook in <a href="subsidies.csv">subsidies.csv</a>.</p></noscript>
+</body>
+</html>
