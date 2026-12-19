@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "id": 34,
+   "name": "Wellcome Climate Impacts Awards 2027",
+   "funder": "Wellcome",
+   "scope": "Internationaal",
+   "type": "Consortium of netwerk",
+   "lines": [
+    "Transitie"
+   ],
+   "topics": [
+    "Verspilling en milieu"
+   ],
+   "fit": "Breed",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Beheerder kan elke non-profitorganisatie zijn, behalve in het vasteland van China.",
+   "summary": "Tot £ 2,5 miljoen voor maximaal drie jaar voor teams die gezondheidseffecten van klimaatverandering zichtbaar maken voor beslissers. De laatste open ronde sloot op 8 april 2026. Volgens Wellcome komt er in 2027 geen open ronde; een beperkt aantal eerdere aanvragers wordt in januari 2027 uitgenodigd voor een besloten ronde.",
+   "why": "Alleen kansrijk als medicijngebruik aan klimaat en gezondheid wordt gekoppeld, bijvoorbeeld bij hitte.",
+   "budget": {
+    "min": null,
+    "max": 2500000,
+    "currency": "GBP"
+   },
+   "status": "Gesloten",
+   "opens": null,
+   "deadline": "2027-04-08",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Aanvraag",
+   "phases": "1 ronde",
+   "partnersRequired": true,
+   "partnersNote": "Transdisciplinair team met partijen die klimaatactie kunnen aanjagen.",
+   "recurrence": "Jaarlijks",
+   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
+   "pecpId": 237,
+   "added": "2026-12-15",
+   "lastVerified": "2026-11-14"
+  },
+  {
    "id": 67,
    "name": "GGG Alledaagse Aandoeningen in de huisartsenpraktijk",
    "funder": "ZonMw",

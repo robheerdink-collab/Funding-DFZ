@@ -36,7 +36,7 @@
    "url": "https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1",
    "pecpId": 197,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 2,
@@ -93,11 +93,11 @@
    "uu": "Aanvrager",
    "hu": "Nee",
    "eligibilityNote": "Voor studenten farmacie in Groningen, Leiden en Utrecht die kandidaat-lid zijn van de KNMP.",
-   "summary": "Beurs voor farmaciestudenten die minstens twee weken in het buitenland onderzoek doen als onderdeel van hun studie. Beoordeling drie keer per jaar, met sluitingsdata 1 januari, 1 juli en 1 oktober. Een lichte aanvraag levert € 300 tot € 500 op, een zware kan hoger uitvallen. Eén aanvraag per student, vóór de start van het onderzoek.",
+   "summary": "Beurs voor farmaciestudenten die minstens twee weken in het buitenland onderzoek doen als onderdeel van hun studie. Beoordeling drie keer per jaar, met sluitingsdata 1 januari, 1 juli en 1 oktober. Een lichte aanvraag levert € 300 tot € 500 op, een zware maximaal € 3.000. Eén aanvraag per student, vóór de start van het onderzoek.",
    "why": "Voor UU-studenten met een buitenlandse stage over farmaceutische zorg.",
    "budget": {
     "min": 300,
-    "max": null,
+    "max": 3000,
     "currency": "EUR"
    },
    "status": "Doorlopend",
@@ -109,10 +109,10 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Meerdere rondes per jaar",
-   "url": "https://www.knmp.nl/beroepsontwikkeling/onderzoek/stipendiafonds",
+   "url": "https://www.knmp.nl/beroepsontwikkeling/onderzoek/knmp-stipendiafonds",
    "pecpId": 154,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 8,
@@ -129,10 +129,14 @@
    "fit": "Breed",
    "uu": "Nee",
    "hu": "Aanvrager",
-   "eligibilityNote": "Alleen voor docenten en onderzoekers in het hbo.",
-   "summary": "Traject van 12 tot 18 maanden voor minimaal 0,4 fte waarin een docent of onderzoeker in het hbo zich verder ontwikkelt in praktijkgericht onderzoek. De hogeschool draagt minstens 25% van de totale trajectkosten bij. Sluit 12 januari 2027 om 14.00 uur. De link gaat naar de officiële oproep in de Staatscourant.",
+   "eligibilityNote": "Alleen door de overheid bekostigde hogescholen dienen in. De fellow heeft een aanstelling van minimaal 0,6 fte als docent of onderzoeker en werkt onder verantwoordelijkheid van een lector.",
+   "summary": "Traject van 12 tot 18 maanden voor minimaal 0,4 fte waarin een docent of onderzoeker in het hbo zich verder ontwikkelt in praktijkgericht onderzoek. Maximaal € 50.000 per fellow; de hogeschool draagt minstens 25% van de totale trajectkosten bij. Sluit 12 januari 2027 om 14.00 uur.",
    "why": "Tijd voor een docent Farmakunde om binnen het lectoraat onderzoek te doen.",
-   "budget": null,
+   "budget": {
+    "min": null,
+    "max": 50000,
+    "currency": "EUR"
+   },
    "status": "Open",
    "opens": null,
    "deadline": "2027-01-12",
@@ -142,10 +146,10 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Periodiek",
-   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-31435.pdf",
+   "url": "https://regieorgaan-sia.nl/calls/fellowships-voor-docent-onderzoekers-januari-2027",
    "pecpId": null,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 9,
@@ -178,7 +182,7 @@
    "url": "https://www.nwo.nl/calls/promotiebeurs-voor-leraren-2027-i",
    "pecpId": null,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 40,
@@ -216,7 +220,7 @@
    "url": "https://research.longfonds.nl/grants-and-other-support/consortium-grants",
    "pecpId": 124,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 3,
@@ -255,7 +259,7 @@
    "url": "https://www.zonmw.nl/nl/subsidie/research-initiated-ronde-2-onderzoek-naar-organisatie-van-passende-zorg",
    "pecpId": 322,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 11,
@@ -292,7 +296,7 @@
    "url": "https://regieorgaan-sia.nl/calls/financiering-hbo-postdoc-januari-2027",
    "pecpId": null,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 16,
@@ -331,7 +335,7 @@
    "url": "https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1",
    "pecpId": 211,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 26,
@@ -351,7 +355,7 @@
    "uu": "Aanvrager",
    "hu": "Aanvrager",
    "eligibilityNote": "De HU kan via Regieorgaan SIA meedoen. ZonMw zit in het secretariaat van de oproep. De nationale voorwaarden staan in de bijlage bij de oproep.",
-   "summary": "Internationale consortia die onderzoek doen naar het zorgpersoneel van de toekomst. Eindgebruikers, bedrijven en kennisinstellingen horen in elk consortium. Vooraanmelding uiterlijk 21 januari 2027 om 14.00 uur, volledige aanvraag uiterlijk 24 juni 2027. De pagina's noemen geen bedrag per project.",
+   "summary": "Internationale consortia die onderzoek doen naar het zorgpersoneel van de toekomst. Eindgebruikers, bedrijven en kennisinstellingen horen in elk consortium. Vooraanmelding uiterlijk 21 januari 2027 om 14.00 uur, volledige aanvraag uiterlijk 24 juni 2027 om 14.00 uur; indienen gaat via het THCS-partnerschap. Regieorgaan SIA stelt € 900.000 beschikbaar voor deelname van hogescholen; een bedrag per project staat er niet bij.",
    "why": "Taakverschuiving naar apothekers, farmakundigen en apothekersassistenten past midden in dit thema.",
    "budget": null,
    "status": "Open",
@@ -366,7 +370,7 @@
    "url": "https://regieorgaan-sia.nl/calls/transforming-health-and-care-systems-2027-thcs",
    "pecpId": 256,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 12,
@@ -385,7 +389,7 @@
    "uu": "Nagaan",
    "hu": "Partner",
    "eligibilityNote": "Alleen een hogeschool met een lector in het Lectorenplatform Informele Zorg kan penvoerder zijn; elke hogeschool kan medeaanvrager zijn. De oproep noemt universiteiten niet als partner.",
-   "summary": "Bouwt in vier jaar aan een sterke onderzoeksgroep rond informele zorg, met een tweede fase van vier jaar daarna. Maximaal € 1 miljoen per aanvraag en ook maximaal € 1 miljoen in totaal, dus in de praktijk één toekenning. Partners dragen minimaal 50% van het subsidiebedrag bij, in geld of natura. Sluit 26 januari 2027 om 14.00 uur. ZonMw zet hiernaast een oproep uit over samenwerking tussen professionals en informele zorgverleners.",
+   "summary": "Bouwt in vier jaar aan een sterke onderzoeksgroep rond informele zorg, met een tweede fase van vier jaar daarna. Maximaal € 1 miljoen per aanvraag en ook maximaal € 1 miljoen in totaal, dus in de praktijk één toekenning. Partners dragen minimaal 50% van het subsidiebedrag bij, in geld of natura. Sluit 26 januari 2027 om 14.00 uur. De verwante ZonMw-oproep over samenwerking tussen V&V-professionals en informele zorgverleners sloot op 24 november 2026 voor nieuwe projectideeën.",
    "why": "Medicatiehulp door mantelzorgers is een bestaand thema binnen Samenwerking in duurzame farmaceutische zorg.",
    "budget": {
     "min": null,
@@ -404,7 +408,7 @@
    "url": "https://regieorgaan-sia.nl/calls/sprong-informele-zorg",
    "pecpId": null,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 55,
@@ -439,6 +443,45 @@
    "pecpId": 318,
    "added": "2026-12-15",
    "lastVerified": "2026-12-05"
+  },
+  {
+   "id": 41,
+   "name": "Diabetes Fonds Junior Fellowships 2027",
+   "funder": "Diabetes Fonds",
+   "scope": "Nationaal",
+   "type": "Persoonsgebonden beurs",
+   "lines": [
+    "Talent en netwerk",
+    "Implementatie"
+   ],
+   "topics": [
+    "Therapietrouw en zelfmanagement",
+    "Onderwijs en talent"
+   ],
+   "fit": "Breed",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Voor onderzoekers die in de afgelopen drie jaar zijn gepromoveerd of binnenkort promoveren, verbonden aan een universiteit, hogeschool, umc, STZ-ziekenhuis of non-profitonderzoeksinstituut.",
+   "summary": "Persoonlijke beurs voor diabetesonderzoek vanuit elke discipline. In 2027 alleen Junior Fellowships, geen Senior: twee beurzen van maximaal € 300.000 voor maximaal vier jaar. Letter of intent uiterlijk 8 februari 2027 om 12.00 uur; wie wordt uitgenodigd, dient uiterlijk 26 mei 2027 de volledige aanvraag in. Online informatiebijeenkomst op 12 januari 2027.",
+   "why": "Een van de weinige persoonlijke beurzen waarvoor ook hbo-onderzoekers in aanmerking komen.",
+   "budget": {
+    "min": null,
+    "max": 300000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-02-08",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Vooraanmelding",
+   "phases": "2 rondes",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Jaarlijks",
+   "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships",
+   "pecpId": 351,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 4,
@@ -478,46 +521,7 @@
    "url": "https://www.zonmw.nl/nl/subsidie/onderzoeksconsortia-voor-passend-zorgaanbod-over-de-gehele-zorgketen-msz",
    "pecpId": 346,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
-  },
-  {
-   "id": 41,
-   "name": "Diabetes Fonds Fellowships 2027, junior en senior",
-   "funder": "Diabetes Fonds",
-   "scope": "Nationaal",
-   "type": "Persoonsgebonden beurs",
-   "lines": [
-    "Talent en netwerk",
-    "Implementatie"
-   ],
-   "topics": [
-    "Therapietrouw en zelfmanagement",
-    "Onderwijs en talent"
-   ],
-   "fit": "Breed",
-   "uu": "Aanvrager",
-   "hu": "Aanvrager",
-   "eligibilityNote": "Voor onderzoekers bij universiteiten, umc's, hogescholen en non-profitinstituten.",
-   "summary": "Persoonlijke beurs voor diabetesonderzoek, tot € 300.000 (junior) of € 350.000 (senior) voor maximaal vier jaar. De datum is een schatting op basis van een eerdere ronde, waarin de intentieverklaring in februari werd ingediend.",
-   "why": "Een van de weinige persoonlijke beurzen waarvoor ook hbo-onderzoekers in aanmerking komen.",
-   "budget": {
-    "min": null,
-    "max": 350000,
-    "currency": "EUR"
-   },
-   "status": "Aangekondigd",
-   "opens": null,
-   "deadline": "2027-02-10",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Vooraanmelding",
-   "phases": "2 rondes",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Jaarlijks",
-   "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships",
-   "pecpId": 351,
-   "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 27,
@@ -855,7 +859,7 @@
    "uu": "Aanvrager",
    "hu": "Aanvrager",
    "eligibilityNote": "Hogescholen, universiteiten en andere kennisinstellingen kunnen aanvragen.",
-   "summary": "Verkennend onderzoek van een jaar met minstens twee praktijkpartners, van wie één mkb-bedrijf. De KIEM-ronden van 2026 gingen tot € 40.000 en sloten op 24 maart en 15 september. Voor 2027 is nog niets gepubliceerd; de datum is een schatting op basis van maart 2026.",
+   "summary": "Verkennend onderzoek van een jaar met minstens twee praktijkpartners, van wie één mkb-bedrijf, tot € 40.000. De KIEM-ronden van 2026 sloten op 24 maart en 15 september. Op de KIEM-pagina van SIA staan voor 2027 alleen thematische calls (onder meer AI, GoChem, HighTech en artrosezorg), nog geen KIEM Open. De datum is een schatting op basis van maart 2026.",
    "why": "Klein startgeld dat UU en HU allebei kunnen aanvragen, bijvoorbeeld als opstap naar RAAK.",
    "budget": {
     "min": null,
@@ -871,10 +875,10 @@
    "partnersRequired": true,
    "partnersNote": "Minstens twee praktijkpartners, waarvan één mkb-bedrijf.",
    "recurrence": "Meerdere rondes per jaar",
-   "url": "https://regieorgaan-sia.nl/financiering/",
+   "url": "https://regieorgaan-sia.nl/regelingen/kiem",
    "pecpId": null,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 35,
@@ -1024,7 +1028,7 @@
    "url": "https://www.nwo.nl/en/researchprogrammes/open-competition-ssh",
    "pecpId": 372,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 43,
@@ -1042,61 +1046,24 @@
    ],
    "fit": "Breed",
    "uu": "Aanvrager",
-   "hu": "Nagaan",
-   "eligibilityNote": "Formele voorwaarden zijn nog niet gepubliceerd.",
-   "summary": "Themaoproep met twee onderwerpen: leefstijl als onderdeel van de behandeling, en communicatie, informatie en samen beslissen. Volgens de planning van KWF, die nog kan schuiven, opent de oproep op 19 januari 2027, met vooraanmelding op 6 april en volledige aanvraag op 24 augustus 2027. Het budget is nog niet bekend.",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Hogescholen mogen als hoofdorganisatie indienen. Een instelling die nog niet in KWF-GMS staat, vraagt registratie minstens zes weken voor de sluitingsdatum aan.",
+   "summary": "Themaoproep over gelijkwaardige en inclusieve kankerzorg met twee onderwerpen: leefstijl als onderdeel van behandeling en nazorg, en communicatie, informatie en samen beslissen over behandeling. Indicatief budget € 8 miljoen in totaal, zonder vast bedrag per project. Vooraanmelding van 19 januari tot 6 april 2027 om 12.00 uur; volledige aanvraag van 1 juni tot 24 augustus 2027 om 12.00 uur; besluit in december 2027. Alleen implementatie of opschaling zonder duidelijke onderzoeksvraag valt buiten de oproep.",
    "why": "Begrijpelijke uitleg en samen beslissen over medicatie bij kanker.",
    "budget": null,
    "status": "Aangekondigd",
    "opens": "2027-01-19",
    "deadline": "2027-04-06",
-   "deadlineConfirmed": false,
+   "deadlineConfirmed": true,
    "deadlineStage": "Vooraanmelding",
    "phases": "2 rondes",
    "partnersRequired": true,
    "partnersNote": "Projectteams met onderzoekers, zorgprofessionals, beleidsmakers en patiëntvertegenwoordigers verwacht.",
    "recurrence": "Onbekend",
-   "url": "https://www.kwf.nl/events/equator",
+   "url": "https://www.kwf.nl/en/forresearchers/funding/equator",
    "pecpId": 291,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-12"
-  },
-  {
-   "id": 34,
-   "name": "Wellcome Climate Impacts Awards 2027",
-   "funder": "Wellcome",
-   "scope": "Internationaal",
-   "type": "Consortium of netwerk",
-   "lines": [
-    "Transitie"
-   ],
-   "topics": [
-    "Verspilling en milieu"
-   ],
-   "fit": "Breed",
-   "uu": "Aanvrager",
-   "hu": "Aanvrager",
-   "eligibilityNote": "Beheerder kan elke non-profitorganisatie zijn, behalve in het vasteland van China.",
-   "summary": "Tot £ 2,5 miljoen voor maximaal drie jaar voor teams die gezondheidseffecten van klimaatverandering zichtbaar maken voor beslissers. Wellcome heeft de volgende datum nog niet gepubliceerd; april 2027 is een schatting op basis van de vorige ronde.",
-   "why": "Alleen kansrijk als medicijngebruik aan klimaat en gezondheid wordt gekoppeld, bijvoorbeeld bij hitte.",
-   "budget": {
-    "min": null,
-    "max": 2500000,
-    "currency": "GBP"
-   },
-   "status": "Aangekondigd",
-   "opens": null,
-   "deadline": "2027-04-08",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Aanvraag",
-   "phases": "1 ronde",
-   "partnersRequired": true,
-   "partnersNote": "Transdisciplinair team met partijen die klimaatactie kunnen aanjagen.",
-   "recurrence": "Jaarlijks",
-   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
-   "pecpId": 237,
-   "added": "2026-12-15",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 44,
@@ -1247,7 +1214,7 @@
    "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "pecpId": 271,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 57,
@@ -1382,7 +1349,7 @@
    "uu": "Aanvrager",
    "hu": "Aanvrager",
    "eligibilityNote": "Ronde 1 had open inschrijving voor projecten met apothekers, huisartsen, wijkverpleging of het sociaal domein. Voor ronde 2 is de oproep er nog niet.",
-   "summary": "Tweede ronde voor vernieuwende farmaceutische zorg buiten het ziekenhuis. ZonMw verwacht de opening in de eerste helft van 2027; een deadline is nog niet bekend en de getoonde maand is een schatting. In ronde 1 was € 5,41 miljoen beschikbaar: maximaal € 125.000 voor fase 1 (12 maanden) en € 320.000 voor fase 2 (24 maanden). Duurzaamheid, arbeidsinzet, toegankelijkheid en kosten waren daarin expliciete doelen.",
+   "summary": "Tweede ronde voor vernieuwende farmaceutische zorg buiten het ziekenhuis. ZonMw verwacht de opening in februari 2027 (onder voorbehoud); een deadline is nog niet bekend en de getoonde maand is een schatting. In ronde 1 was € 5,41 miljoen beschikbaar: maximaal € 125.000 voor fase 1 (12 maanden) en € 320.000 voor fase 2 (24 maanden). Duurzaamheid, arbeidsinzet, toegankelijkheid en kosten waren daarin expliciete doelen.",
    "why": "De ronde die het dichtst op duurzame farmaceutische zorg zit. Begin nu met partners in de eerste lijn.",
    "budget": {
     "min": null,
@@ -1401,7 +1368,7 @@
    "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "pecpId": 268,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 22,
@@ -1474,7 +1441,7 @@
    "partnersRequired": false,
    "partnersNote": "Ontvangende instelling in het buitenland.",
    "recurrence": "Jaarlijks",
-   "url": "https://www.knaw.nl/en/science-funds/knaw-van-leersum-grant",
+   "url": "https://knaw.nl/en/funds-and-prizes/academy-van-leersum-grant",
    "pecpId": 160,
    "added": "2026-12-15",
    "lastVerified": "2026-10-10"
@@ -1572,7 +1539,7 @@
    "uu": "Aanvrager",
    "hu": "Nagaan",
    "eligibilityNote": "Nog geen oproep. Controleer bij publicatie wie hoofdaanvrager mag zijn.",
-   "summary": "Open ronde van Goed Gebruik Geneesmiddelen voor onderzoek naar beter, veiliger en doelmatiger medicijngebruik. Nog niet aangekondigd. Open Ronde 16 had € 6 miljoen, tot € 1,5 miljoen per project, met projectideeën uiterlijk 14 september 2026. Daar kwamen 87 ideeën binnen, dus reken op stevige concurrentie. De datum is een schatting: vorige ronde plus een jaar.",
+   "summary": "Open ronde van Goed Gebruik Geneesmiddelen voor onderzoek naar beter, veiliger en doelmatiger medicijngebruik. Nog niet aangekondigd: in het ZonMw-overzicht van 17 december 2026 staat ronde 17 niet bij de verwachte oproepen. Open Ronde 16 had € 6 miljoen, tot € 1,5 miljoen per project, met projectideeën uiterlijk 14 september 2026. Daar kwamen 87 ideeën binnen, dus reken op stevige concurrentie. De datum is een schatting: vorige ronde plus een jaar.",
    "why": "Eigen onderwerpkeuze. ZonMw noemt de Open Ronde zelf als plek waar duurzaamheid meeweegt.",
    "budget": {
     "min": null,
@@ -1588,10 +1555,10 @@
    "partnersRequired": true,
    "partnersNote": "In eerdere ronden werd samenwerking met patiënten, zorgverleners of verzekeraars verwacht.",
    "recurrence": "Jaarlijks",
-   "url": "https://www.zonmw.nl/nl/programma/goed-gebruik-geneesmiddelen",
+   "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "pecpId": 208,
    "added": "2026-12-15",
-   "lastVerified": "2026-12-15"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 54,
