@@ -1,11 +1,11 @@
 {
- "lastRun": "2026-12-19T07:03:36+01:00",
- "runSummary": "0 nieuw, 10 bijgewerkt, 1 gesloten",
- "lastBuild": "2026-12-19T06:03:36.355Z",
- "activeCount": 57,
- "archiveCount": 10,
- "uuCount": 53,
- "huCount": 41,
- "bothCount": 38,
+ "lastRun": "2026-12-26T07:15:00+01:00",
+ "runSummary": "0 nieuw, 10 bijgewerkt, 2 gesloten",
+ "lastBuild": "2026-12-26T06:12:52.383Z",
+ "activeCount": 55,
+ "archiveCount": 12,
+ "uuCount": 51,
+ "huCount": 39,
+ "bothCount": 36,
  "maxId": 67
 }

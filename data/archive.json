@@ -38,6 +38,83 @@
    "lastVerified": "2026-11-14"
   },
   {
+   "id": 2,
+   "name": "ISP-opleiding: leren door implementeren (subsidie voor de praktijkcasus)",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie",
+    "Talent en netwerk"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Onderwijs en talent"
+   ],
+   "fit": "Kern",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Alleen voor organisaties met een fellow die is toegelaten tot de ISP-opleiding die op 13 januari 2027 start.",
+   "summary": "Vergoedt de uren die een fellow besteedt aan de verplichte praktijkcasus in de opleiding tot Implementation Science Practitioner, onderdeel van het Kaderprogramma Passende Zorg. Maximaal € 25.000 per aanvraag uit € 625.000, op volgorde van binnenkomst. Projecten duren hooguit 18 maanden en zijn uiterlijk 13 juli 2028 klaar.",
+   "why": "Bouwt implementatie-expertise op bij een apotheker, farmakundige of onderzoeker in het team.",
+   "budget": {
+    "min": null,
+    "max": 25000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": "2026-11-12",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Aanvraag",
+   "phases": "1 ronde",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Onbekend",
+   "url": "https://www.zonmw.nl/nl/subsidie/isp-opleiding-leren-door-implementeren",
+   "pecpId": 362,
+   "added": "2026-12-15",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 1,
+   "name": "Geneesmiddelen VIMP 2026-1 (verspreidings- en implementatie-impuls)",
+   "funder": "ZonMw",
+   "scope": "Nationaal",
+   "type": "Projectsubsidie",
+   "lines": [
+    "Implementatie"
+   ],
+   "topics": [
+    "Implementatie in de praktijk",
+    "Therapietrouw en zelfmanagement"
+   ],
+   "fit": "Kern",
+   "uu": "Aanvrager",
+   "hu": "Aanvrager",
+   "eligibilityNote": "Aanvrager is een rechtspersoon in Nederland. Het onderliggende ZonMw-project mag maximaal drie jaar geleden zijn afgerond.",
+   "summary": "Impuls binnen Goed Gebruik Geneesmiddelen om resultaten van afgerond ZonMw-onderzoek in de praktijk te krijgen. Alleen verspreiden is niet genoeg: er moet implementatie in zitten. Maximaal € 50.000 en 18 maanden per project, uit een totaal van € 250.000. De ronde kan eerder dicht als het geld op is. Sluit 22 december 2026 om 14.00 uur; indienen in het Nederlands.",
+   "why": "Vervolggeld voor afgeronde ZonMw-projecten over medicatie die nog geen vaste plek in de praktijk hebben.",
+   "budget": {
+    "min": null,
+    "max": 50000,
+    "currency": "EUR"
+   },
+   "status": "Gesloten",
+   "opens": "2026-06-22",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Uitgewerkte aanvraag",
+   "phases": "1 ronde",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodiek",
+   "url": "https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1",
+   "pecpId": 197,
+   "added": "2026-12-15",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 67,
    "name": "GGG Alledaagse Aandoeningen in de huisartsenpraktijk",
    "funder": "ZonMw",

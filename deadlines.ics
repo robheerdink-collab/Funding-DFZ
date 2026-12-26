@@ -6,43 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Funding Watch DFZ
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
-UID:funding-dfz-1-20261222@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Deadline uitgewerkte aanvraag: Geneesmiddelen VIMP 2026-1 (verspre
- idings- en implementatie-impuls)
-DESCRIPTION:ZonMw. UU: aanvrager\, HU: aanvrager.\n\nImpuls binnen Goed Ge
- bruik Geneesmiddelen om resultaten van afgerond ZonMw-onderzoek in de pra
- ktijk te krijgen. Alleen verspreiden is niet genoeg: er moet implementati
- e in zitten. Maximaal € 50.000 en 18 maanden per project\, uit een tota
- al van € 250.000. De ronde kan eerder dicht als het geld op is. Sluit 2
- 2 december 2026 om 14.00 uur; indienen in het Nederlands.\n\nhttps://www.
- zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1
-URL:https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:funding-dfz-2-20261222@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Deadline aanvraag: ISP-opleiding: leren door implementeren (subsid
- ie voor de praktijkcasus)
-DESCRIPTION:ZonMw. UU: aanvrager\, HU: aanvrager.\n\nVergoedt de uren die 
- een fellow besteedt aan de verplichte praktijkcasus in de opleiding tot I
- mplementation Science Practitioner\, onderdeel van het Kaderprogramma Pas
- sende Zorg. Maximaal € 25.000 per aanvraag uit € 625.000\, op volgord
- e van binnenkomst. Projecten duren hooguit 18 maanden en zijn uiterlijk 1
- 3 juli 2028 klaar.\n\nhttps://www.zonmw.nl/nl/subsidie/isp-opleiding-lere
- n-door-implementeren
-URL:https://www.zonmw.nl/nl/subsidie/isp-opleiding-leren-door-implementere
- n
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:funding-dfz-45-20270101@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline aanvraag: KNMP Stipendiafonds: studiereis naar het buiten
@@ -59,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-8-20270112@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline aanvraag: Fellowships voor docent-onderzoekers\, januari 
@@ -76,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-9-20270112@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline aanvraag: Promotiebeurs voor leraren 2027-I
@@ -91,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-40-20270118@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline vooraanmelding: Longfonds Consortium Grant 2027
@@ -107,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-3-20270119@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline projectidee: Passende Zorg: Research initiated ronde 2\, 
@@ -126,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-11-20270119@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline aanvraag: Financiering hbo-postdoc\, januari 2027
@@ -141,22 +106,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-16-20270119@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline aanvraag: SSH Open Competitie Explore 2027\, ronde 1
-DESCRIPTION:NWO. UU: aanvrager\, HU: nagaan.\n\nKlein project van 6 tot 24
-  maanden binnen de sociale en geesteswetenschappen\, tot € 50.000. Eén
-  aanvrager\, geen medeaanvragers en maximaal één Open Competitie-voorst
- el per jaar. Sluit 19 januari 2027 om 14.00 uur; daarna volgen ronden op 
- 6 april en 14 september.\n\nhttps://www.nwo.nl/en/calls/ssh-open-competit
- ion-explore-2027-round-1
+DESCRIPTION:NWO. UU: aanvrager\, HU: nee.\n\nKlein project van 6 tot 24 ma
+ anden binnen de sociale en geesteswetenschappen\, tot € 50.000. Eén aa
+ nvrager\, geen medeaanvragers en maximaal één Open Competitie-voorstel 
+ per jaar. Sluit 19 januari 2027 om 14.00 uur; daarna volgen ronden op 6 a
+ pril en 14 september.\n\nhttps://www.nwo.nl/en/calls/ssh-open-competition
+ -explore-2027-round-1
 URL:https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-26-20270121@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline vooraanmelding: THCS 2027: Transforming the Health and Ca
@@ -175,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-12-20270126@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline aanvraag: SPRONG Informele Zorg
@@ -193,7 +158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-55-20270205@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Deadline aanvraag: Utrechts Universiteitsfonds: subsidie voor onde
@@ -210,7 +175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-41-20270208@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline vooraanmelding: Diabetes Fonds Junior Fellowships 2027
@@ -228,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-4-20270209@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline projectidee: Passende Zorg: onderzoeksconsortia voor pass
@@ -248,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-27-20270217@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Deadline aanvraag: HORIZON-HLTH-2027-01-CARE-02: bijwerkingen door
@@ -267,7 +232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-28-20270217@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Deadline aanvraag: HORIZON-HLTH-2027-01-STAYHLTH-01: zelfstandig l
@@ -285,23 +250,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-29-20270224@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Deadline aanvraag: EU4Health werkprogramma 2026: actiesubsidies
 DESCRIPTION:EU4Health. UU: aanvrager\, HU: aanvrager.\n\nElf onderwerpen\,
-  samen ongeveer € 49 miljoen\, waaronder AI in de eerste lijn en klaar 
- zijn voor hergebruik van zorgdata. Meestal wordt per onderwerp één voor
- stel toegekend. Sluit 24 februari 2027 om 17.00 uur; een tweede reeks ope
- nt naar verwachting 7 januari en sluit 7 april 2027.\n\nhttps://hadea.ec.
- europa.eu/programmes/eu4health/calls-and-contracts/tentative-calendar_en
+  samen ongeveer € 49 miljoen\, waaronder AI in de eerste lijn (€ 2\,5
+  miljoen) en klaar zijn voor hergebruik van zorgdata. Meestal wordt per o
+ nderwerp één voorstel toegekend. Sluit 24 februari 2027: het nieuwsberi
+ cht van HaDEA noemt 17.00 uur\, de pagina van het AI-onderwerp 12.00 uur;
+  controleer het tijdstip in het portaal. Een tweede reeks opent naar verw
+ achting 7 januari en sluit 7 april 2027.\n\nhttps://hadea.ec.europa.eu/pr
+ ogrammes/eu4health/calls-and-contracts/tentative-calendar_en
 URL:https://hadea.ec.europa.eu/programmes/eu4health/calls-and-contracts/te
  ntative-calendar_en
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-13-20270302@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Deadline aanvraag: RAAK-mkb\, maart 2027
@@ -309,15 +276,16 @@ DESCRIPTION:Regieorgaan SIA. UU: partner\, HU: aanvrager.\n\nTweejarig pra
  ktijkgericht onderzoek van een hogeschool met mkb-bedrijven. Maximaal €
   375.000 subsidie; daar hoort € 325.000 eigen bijdrage en cofinancierin
  g bij\, in geld of natura. Hooguit 25% van de subsidie gaat naar partners
-  die geen hogeschool zijn. Open sinds 5 november 2026\, sluit 2 maart 202
- 7 om 14.00 uur\, bekendmaking in september 2027.\n\nhttps://regieorgaan-s
- ia.nl/calls/raak-mkb-maart-2027
+  die geen hogeschool zijn. In deze ronde is € 6\,75 miljoen beschikbaar
+  voor naar verwachting maximaal 18 projecten. Open sinds 5 november 2026\
+ , sluit 2 maart 2027 om 14.00 uur\, bekendmaking in september 2027.\n\nht
+ tps://regieorgaan-sia.nl/calls/raak-mkb-maart-2027
 URL:https://regieorgaan-sia.nl/calls/raak-mkb-maart-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-18-20270302@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Deadline aanvraag: NWA Wetenschapscommunicatie 2027: Pioniers
@@ -332,8 +300,26 @@ URL:https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-dfz-42-20270303@robheerdink-collab.github.io
+DTSTAMP:20261226T061252Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Deadline aanvraag: Trombosestichting: Impactronde voor kleine proj
+ ecten 2027
+DESCRIPTION:Trombosestichting Nederland. UU: aanvrager\, HU: nagaan.\n\nNi
+ euwe ronde in 2027 voor kleine projecten over trombose\, tot € 15.000 e
+ n 12 maanden. De patiëntenadviesraad beoordeelt mee\, dus schrijf in gew
+ one taal. Deadline woensdag 3 maart 2027 om 9.00 uur; richtlijnen en aanv
+ raagformulier volgen zo snel mogelijk. Daarnaast is er een ronde voor gro
+ te projecten (tot € 325.000\, vier jaar) met deadline 12 mei 2027; info
+ rmatie volgt in januari 2027.\n\nhttps://www.trombosestichting.nl/onderzo
+ ek/voor-onderzoekers/
+URL:https://www.trombosestichting.nl/onderzoek/voor-onderzoekers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-dfz-39-20270331@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline aanvraag: FIP SAPS Congress Attendance Grant 2027 (Kuala 
@@ -347,22 +333,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-17-20270406@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Deadline aanvraag: SSH Open Competitie Explore 2027\, ronde 2 en 3
-DESCRIPTION:NWO. UU: aanvrager\, HU: nagaan.\n\nVervolgronden van dezelfde
-  regeling: tot € 50.000 voor 6 tot 24 maanden\, één aanvrager. Deadli
- nes op 6 april en 14 september 2027 om 14.00 uur. Maximaal één Open Com
- petitie-voorstel per kalenderjaar; stem de domeinkeuze bij een onderwerp 
- uit de zorg vooraf af met NWO.\n\nhttps://www.nwo.nl/en/researchprogramme
- s/open-competition-ssh
+DESCRIPTION:NWO. UU: aanvrager\, HU: nee.\n\nVervolgronden van dezelfde re
+ geling: tot € 50.000 voor 6 tot 24 maanden\, één aanvrager. Deadlines
+  op 6 april en 14 september 2027 om 14.00 uur. Maximaal één Open Compet
+ itie-voorstel per kalenderjaar; stem de domeinkeuze bij een onderwerp uit
+  de zorg vooraf af met NWO.\n\nhttps://www.nwo.nl/en/researchprogrammes/o
+ pen-competition-ssh
 URL:https://www.nwo.nl/en/researchprogrammes/open-competition-ssh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-dfz-43-20270406@robheerdink-collab.github.io
-DTSTAMP:20261219T060336Z
+DTSTAMP:20261226T061252Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Deadline vooraanmelding: KWF EQUATOR 2027: gelijkwaardige kankerzo
